@@ -1,6 +1,5 @@
-import { useState } from 'react';
 import { Link } from "react-router-dom";
-import { FaFlask, FaChartLine, FaRobot, FaUsers,  FaChartBar } from 'react-icons/fa'; // FaEye, FaRobot, FaCertificate, FaChartBar
+import { FaFlask, FaChartLine, FaRobot, FaUsers,  FaChartBar, FaGithub } from 'react-icons/fa'; // FaEye, FaRobot, FaCertificate, FaChartBar
 import "../styles/researchPage.css";
 import { Navbar } from "../components/navbar"; // Import Navbar
 
@@ -21,7 +20,8 @@ export const researchProjects = [
         'Scalable design supporting multiple datasets and real-time visualisation'
       ],
       imageUrl: "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=928&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      icon: <FaChartBar className="text-info" size={32} />
+      icon: <FaChartBar className="text-info" size={32} />,
+      githubUrl: 'https://github.com/vicharanashala/DDD'
     }, 
 
     {
@@ -41,7 +41,8 @@ export const researchProjects = [
       // 'Poll automation'
       ],
       imageUrl: "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      icon: <FaUsers className="text-dark" size={32} />
+      icon: <FaUsers className="text-dark" size={32} />,
+      githubUrl: 'https://github.com/vicharanashala/PES'
     },
 
     {
@@ -60,7 +61,8 @@ export const researchProjects = [
     // 'Enhanced classroom interactivity and adaptive teaching support'
     ],
     imageUrl: "https://images.unsplash.com/photo-1576400883215-7083980b6193?q=80&w=1626&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    icon: <FaRobot className="text-primary" size={32} />
+    icon: <FaRobot className="text-primary" size={32} />,
+    githubUrl: 'https://github.com/vicharanashala/poll-automation'
     },
     {
       id:1,
@@ -76,32 +78,28 @@ export const researchProjects = [
         'Interactive content and community features for enhanced engagement'
       ],
       imageUrl: "https://images.unsplash.com/photo-1576400883215-7083980b6193?q=80&w=1626&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      icon: <FaFlask className="text-warning" size={32} />
+      icon: <FaFlask className="text-warning" size={32} />,
+      githubUrl: 'https://github.com/vicharanashala/vibe'
     }
 ];
 
 
 
 const Research = () => {
-  const [activeFilter, setActiveFilter] = useState('all');
-  
-  const filteredProjects = activeFilter === 'all' 
-    ? researchProjects 
-    : researchProjects.filter(project => project.status === activeFilter);
 
 
   return (
     <div className="research-page">
       <Navbar /> 
       {/* Hero Section*/}
-      <section className="hero-section text-white py-6" style={{
-        background: 'linear-gradient(130deg,rgb(253, 232, 224) 0%,rgb(253, 249, 247) 85%)'
+      <section className="hero-section py-6" style={{
+        background: 'linear-gradient(135deg, rgb(240, 248, 250) 0%, rgb(224, 242, 246) 100%)'
       }}>
         <div className="container py-5">
           <div className="row align-items-center">
             <div className="col-lg-8">
 
-              <h1 className="display-4 text-black fw-bold mb-4 mt-4" style={{ marginLeft: '-4px' }}>
+              <h1 className="display-4 fw-bold mb-4 mt-4" style={{ marginLeft: '-4px', color: 'rgb(52, 152, 169)' }}>
                 Research at VLED
               </h1>
               <p className="lead mb-4 fs-4 text-secondary">
@@ -109,7 +107,7 @@ const Research = () => {
               </p>
               <div className="d-flex gap-3">
                 <Link to="/contact?tab=collaborate">
-                <button className="btn btn-lg px-4 text-light dark-button" style= {{ backgroundColor: 'rgb(233, 103, 52)', borderColor: 'rgb(233, 103, 52)' }}>
+                <button className="btn btn-lg px-4 dark-button" style= {{ background: 'linear-gradient(45deg, #3498a9, #66bbcd)', color: 'white', border: 'none', boxShadow: '0 6px 20px rgba(52, 152, 169, 0.3)' }}>
                   Collaborate With Us
                 </button>
                 </Link>
@@ -124,10 +122,10 @@ const Research = () => {
             </div>
             <div className="col-lg-4 d-none d-lg-block">
               <img 
-                src="../images/brain.png" 
+                src="../images/research_page_clear.png" 
                 alt="Research Illustration" 
                 className="img-fluid"
-                style={{ maxWidth: "200px", height: "auto", marginTop: "-10px" }}
+                style={{ maxWidth: "400px", height: "auto", marginTop: "-10px" }}
               />
             </div>
           </div>
@@ -138,41 +136,16 @@ const Research = () => {
       <section className="py-5 bg-light">
         <div className="container-fluid ml-10 mr-10">
           <div className="text-center mb-5">
-            <h2 className="display-5 fw-bold mb-3">Our Research Initiatives</h2>
+            <h2 className="display-5 fw-bold mb-3" style={{ color: 'rgb(52, 152, 169)' }}>Our Research Initiatives</h2>
             <p className="lead text-muted max-w-800 mx-auto">
               Interdisciplinary projects at the intersection of education and cutting-edge technology
             </p>
-            
-            {/* Filter Buttons */}
-            <div className="d-flex justify-content-center mb-4 flex-wrap">
-              <div className="btn-group" role="group">
-                <button
-                  type="button"
-                  className={`btn fw-semibold btn-${activeFilter === 'all' ? 'secondary' : 'outline-warning'}`}
-                  onClick={() => setActiveFilter('all')}
-                >
-                  All Projects
-                </button>
-                <button
-                  type="button"
-                  className={`btn fw-semibold btn-${activeFilter === 'ongoing' ? 'secondary' : 'outline-warning'}`}
-                  onClick={() => setActiveFilter('ongoing')}
-                >
-                  Ongoing Research
-                </button>
-                <button
-                  type="button"
-                  className={`btn fw-semibold btn-${activeFilter === 'completed' ? 'secondary' : 'outline-warning'}`}
-                  onClick={() => setActiveFilter('completed')}
-                >
-                  Completed Projects
-                </button>
-              </div>
-            </div>
+            <h2 className="h4 fw-semibold mb-3">Projects</h2>
+
           </div>
 
           <div className="row g-4">
-            {filteredProjects.map((project) => (
+            {researchProjects.map((project) => (
               <div key={project.id} className="col-lg-6">
                 <div className={`project-card card h-100 border-0 shadow-sm overflow-hidden transition-all hover-shadow-lg ${
                   project.status === 'ongoing' ? 'border-start border-4 border-primary-subtle' : 'border-start border-4 border-success-subtle text-dark'
@@ -230,11 +203,17 @@ const Research = () => {
                             <h6 className="text-muted small mb-2">Collaborators</h6>
                             <p className="small fw-bold">{project.partners.join(', ')}</p>
                           </div> */}
-                          {/*
-                          <button className="btn btn-sm btn-outline-secondary" style={{ marginLeft: '8px' }}>
-                            Learn More <i className="fas fa-arrow-right ms-1"></i>
-                          </button>
-                          */}
+                          {project.githubUrl && (
+                            <a 
+                              href={project.githubUrl} 
+                              target="_blank" 
+                              rel="noopener noreferrer"
+                              className="btn btn-sm btn-outline-dark d-flex align-items-center gap-2"
+                            >
+                              <FaGithub size={16} />
+                              View on GitHub
+                            </a>
+                          )}
                         </div>
                       </div>
                     </div>
@@ -250,7 +229,7 @@ const Research = () => {
       <section className="py-5 bg-white">
         <div className="container">
           <div className="text-center mb-5">
-            <h2 className="display-5 fw-bold mb-3">Our Research Approach</h2>
+            <h2 className="display-5 fw-bold mb-3" style={{ color: 'rgb(52, 152, 169)' }}>Our Research Approach</h2>
             <p className="lead text-muted max-w-800 mx-auto">
               Combining rigorous academic research with practical implementation
             </p>
@@ -293,14 +272,14 @@ const Research = () => {
           </div>
         </div>
       </section>
-      <section className="py-5 text-white" style ={{ backgroundColor: 'rgb(233, 103, 52)' }}>
+      <section className="py-5 text-white" style ={{ background: 'linear-gradient(135deg, rgb(52, 152, 169) 0%, rgb(102, 187, 205) 100%)' }}>
         <div className="container text-center py-4">
-          <h2 className= "display-6 fw-bold mb-4" style={{ color: 'rgb(252, 251, 196)' }} >Interested in our research?</h2>
+          <h2 className= "display-6 fw-bold mb-4">Interested in our research?</h2>
           <p className="lead mb-4">We welcome collaborations with academia and industry.</p>
 
           <div className="d-flex justify-content-center gap-3">
-          <Link to="/#contact">
-            <button className="btn btn-light btn-lg px-4">
+          <Link to="/contact">
+            <button className="btn btn-lg px-4" style={{ backgroundColor: '#ffffff', color: 'rgb(52, 152, 169)', fontWeight: 'bold', border: '2px solid #ffffff', transition: 'all 0.3s ease' }} onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 4px 16px rgba(255, 255, 255, 0.5)'; }} onMouseLeave={(e) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = 'none'; }}>
               Contact Us
             </button>
           </Link>

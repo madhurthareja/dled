@@ -187,9 +187,11 @@
 }
 
 .carousel-arrow:hover {
-  background: white;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   transform: translateY(-50%) scale(1.1);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 6px 20px rgba(52, 152, 169, 0.3);
 }
 
 .carousel-arrow-left {
@@ -218,7 +220,7 @@
 
 .carousel-progress-bar {
   height: 100%;
-  background: linear-gradient(90deg, #e96734, #f4a261);
+  background: linear-gradient(90deg, #3498a9, #66bbcd);
   width: 0%;
 }
 
@@ -340,7 +342,7 @@
 
 /* ===== Accessibility ===== */
 .carousel-arrow:focus {
-  outline: 2px solid #e96734;
+  outline: 2px solid #3498a9;
   outline-offset: 2px;
 }
 

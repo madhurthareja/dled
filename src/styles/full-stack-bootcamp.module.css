@@ -1,0 +1,303 @@
+/* full-stack-bootcamp.module.css */
+
+.pageContainer {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    rgb(240, 248, 250) 0%,
+    rgb(224, 242, 246) 100%
+  );
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbarContainer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.navbarBrand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: rgb(52, 152, 169);
+}
+
+.navbarMenu {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbarLink {
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.navbarLink:hover {
+  color: rgb(52, 152, 169);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.heroContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  align-items: center;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.heroSubtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgb(52, 152, 169);
+  margin: 0;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  font-weight: bold;
+  line-height: 1.2;
+  color: rgb(52, 152, 169);
+  margin: 0;
+}
+
+.heroDescription {
+  font-size: 1.125rem;
+  color: #4b5563;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.ctaButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primaryButton {
+  padding: 0.75rem 2rem;
+  color: white;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  background: linear-gradient(45deg, #3498a9, #66bbcd);
+  border: none;
+  box-shadow: 0 6px 20px rgba(52, 152, 169, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.primaryButton:hover {
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  padding: 0.75rem 2rem;
+  background-color: white;
+  color: rgb(52, 152, 169);
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: 2px solid rgb(52, 152, 169);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.secondaryButton:hover {
+  background-color: rgba(52, 152, 169, 0.05);
+}
+
+.heroImage {
+  background-color: #1a1a1a;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.codeSnippet pre {
+  font-family: monospace;
+  font-size: 0.875rem;
+  color: #4ade80;
+  overflow-x: auto;
+  margin: 0;
+}
+
+/* ================= CONTENT ================= */
+
+.contentSection {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.contentSection p {
+  font-size: 1.125rem;
+  color: #374151;
+}
+
+/* ================= FAQ ================= */
+
+.faqSection {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.faqTitle {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: rgb(52, 152, 169);
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faqItem {
+  border: 2px solid rgba(52, 152, 169, 0.3);
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+}
+
+.faqItemExpanded {
+  border-color: rgb(52, 152, 169);
+}
+
+.faqHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+}
+
+.faqQuestion {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.faqAnswer {
+  padding: 0 1.5rem 1.5rem;
+  color: #374151;
+}
+
+/* ================= DISCORD SECTION ================= */
+
+.discordSection {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.discordContainer {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.discordCard {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid rgba(52, 152, 169, 0.3);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(52, 152, 169, 0.15);
+}
+
+.discordTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgb(52, 152, 169);
+  margin-bottom: 0.25rem;
+}
+
+.discordSubtitle {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.discordChannels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.discordChannel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  border: 2px solid rgba(52, 152, 169, 0.2);
+  border-radius: 0.5rem;
+}
+
+.channelIcon {
+  color: rgb(52, 152, 169);
+}
+
+.discordDescription {
+  color: #374151;
+  margin-bottom: 1.5rem;
+}
+
+.discordJoinButton {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  background: linear-gradient(45deg, #3498a9, #66bbcd);
+  color: white;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(52, 152, 169, 0.3);
+}
+
+.discordJoinButton:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .navbarMenu {
+    display: none;
+  }
+
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  .contentSection,
+  .faqSection,
+  .discordSection {
+    padding: 1rem;
+  }
+
+  .discordChannels {
+    grid-template-columns: 1fr;
+  }
+}
