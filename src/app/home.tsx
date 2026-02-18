@@ -5,8 +5,8 @@ import { EventFlash } from "../components/EventFlash";
 import ResearchInitiatives from "../components/ResearchInitiatives";
 import { ResearchApproach } from "../components/ResearchApproach";
 import { MeetTheMinds } from "../components/MeetTheMinds";
-import { AboutDLED } from "../components/AboutDled";
-import { ContactSection } from "../components/ContactSection";
+//import { AboutVLED } from "../components/AboutVled";
+import { SuccessStories } from "../components/SuccessStories";
 import { FooterWrapper } from "../components/FooterFile";
 import { useNavigate } from "react-router-dom";
 import { getNextUpcomingEvent } from "../utils/eventUtils";
@@ -27,8 +27,7 @@ const Home = () => {
             navigate('/about');
           }}
           onContact={() => {
-            const contactSection = document.getElementById('contact');
-            if (contactSection) contactSection.scrollIntoView({ behavior: 'smooth' });
+            navigate('/contact');
           }}
         />
       </div>
@@ -39,14 +38,14 @@ const Home = () => {
       <div>
         <ResearchApproach/>
       </div>
-      <div>
+      <div style={{ display: 'none' }}>
         <MeetTheMinds/>
       </div>
+      {/* <div>
+        <AboutVLED/>
+      </div> */}
       <div>
-        <AboutDLED/>
-      </div>
-      <div>
-        <ContactSection/>
+        <SuccessStories/>
       </div>
       <div>
         <FooterWrapper/>

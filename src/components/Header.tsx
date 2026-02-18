@@ -1,19 +1,21 @@
 import React from 'react';
-import { FaChevronDown } from 'react-icons/fa';
+// import { FaChevronDown } from 'react-icons/fa';
 import '../styles/header.css';
 import { TypedText } from './TypedText';
 import { ImageCarousel } from './ImageCarousel';
 
 const carouselImages = [
   {
-    src: "", 
+    src: "",
     alt: "Collaboration Video",
     title: "VLED Collaboration Showcase",
     description: "Watch our latest collaboration highlights",
     type: "video" as const,
-    videoId: "58sR6ewu9FY" 
+    // videoId: "58sR6ewu9FY" 
+    videoId: "PIIiMWbx2A0"
   },
-  {src: "/images/lab/lab3.jpg",
+  {
+    src: "/images/lab/lab3.jpg",
     alt: "Lab Images",
     title: "Collaborative Learning",
     description: "A space designed for collaborative learning and innovation",
@@ -32,7 +34,7 @@ const carouselImages = [
     title: "MMTTP sponsored CBPAI by IIT Ropar",
     description: "",
     type: "image" as const
-  }, 
+  },
   // {
   //   src: "/images/events/7.png",
   //   alt: "MMTTP",
@@ -56,7 +58,11 @@ export const Header: React.FC<{ onLearnMore?: () => void; onContact?: () => void
   <div className="header">
     <div className="content hero-flex">
       <div className="hero-text">
-        <span className="subtitle">An IIT Ropar Initiative</span>
+        <span className="subtitle">
+          {"An IIT Ropar Initiative".split("").map((char, i) => (
+            <span key={i} className="subtitle-letter">{char === ' ' ? '\u00A0' : char}</span>
+          ))}
+        </span>
         <h1 className="title">
           <TypedText text="Redefining Education Through Innovation" />
         </h1>
@@ -66,7 +72,7 @@ export const Header: React.FC<{ onLearnMore?: () => void; onContact?: () => void
         </p>
         <div className="cta-buttons">
           <button className="btn-black" onClick={onLearnMore}>
-            <span>Learn More</span>
+            <span>About VLED</span>
           </button>
           <button className="btn-outline" onClick={onContact}>
             <span>Contact us</span>
@@ -74,7 +80,7 @@ export const Header: React.FC<{ onLearnMore?: () => void; onContact?: () => void
         </div>
       </div>
       <div className="image-group">
-        <ImageCarousel 
+        <ImageCarousel
           images={carouselImages}
           autoSlide={true}
           slideInterval={6000}
@@ -83,7 +89,7 @@ export const Header: React.FC<{ onLearnMore?: () => void; onContact?: () => void
         />
       </div>
     </div>
-    <div
+    {/* <div
       className="scroll-indicator pointer-cursor"
       onClick={() => {
       const el = document.getElementById('research-initiatives');
@@ -94,6 +100,6 @@ export const Header: React.FC<{ onLearnMore?: () => void; onContact?: () => void
     >
       <div className="scroll-text">Discover More</div>
       <FaChevronDown className="scroll-arrow" />
-    </div>
+    </div> */}
   </div>
 );

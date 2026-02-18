@@ -11,8 +11,8 @@ html, body {
 
 /* Footer Container */
 .footer {
-  background: linear-gradient(130deg, rgb(255, 171, 46) 0%, rgb(255, 224, 46) 85%);
-  color: #2c3e50;
+  background: linear-gradient(135deg, rgb(25, 90, 105) 0%, rgb(40, 120, 135) 100%);
+  color: #ffffff;
   font-family: "Manrope", Helvetica, sans-serif;
   position: relative;
   overflow: hidden;
@@ -51,7 +51,7 @@ html, body {
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 18px;
-  color: #2c3e50;
+  color: #ffffff;
   position: relative;
 }
 
@@ -62,7 +62,7 @@ html, body {
   left: 0;
   width: 35px;
   height: 2px;
-  background: linear-gradient(90deg, #e96734, #f4a261);
+  background: rgba(228, 143, 57, 1);
 }
 
 /* About Section */
@@ -75,43 +75,47 @@ html, body {
   width: auto;
   margin-bottom: 18px;
   object-fit: contain;
+  transform: scale(2.5);
+  transform-origin: left center;
 }
 
 .footer-description {
   font-size: 14px;
   line-height: 1.6;
-  color: #34495e;
+  color: rgba(255, 255, 255, 0.9);
   margin-bottom: 22px;
 }
 
 .footer-social {
   display: flex;
-  gap: 15px;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .social-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  background: rgba(44, 62, 80, 0.1);
-  border-radius: 50%;
-  color: #2c3e50;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   transition: all 0.3s ease;
-  border: 1px solid rgba(44, 62, 80, 0.2);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 0;
 }
 
 .social-link:hover {
-  background: #e96734;
-  color: white;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(233, 103, 52, 0.3);
+  color: rgba(228, 143, 57, 1);
+  transform: translateX(5px);
 }
 
 .social-link svg {
-  font-size: 16px;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.social-link:hover svg {
+  transform: scale(1.15);
 }
 
 /* Footer Links */
@@ -126,7 +130,7 @@ html, body {
 }
 
 .footer-links a {
-  color: #34495e;
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   font-size: 15px;
   transition: all 0.3s ease;
@@ -144,14 +148,14 @@ html, body {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #e96734;
+  background: rgba(228, 143, 57, 1);
   opacity: 0;
   transition: all 0.3s ease;
 }
 
 .footer-links a:hover {
-  color: #e96734;
-  padding-left: 12px;
+  color: rgba(228, 143, 57, 1);
+  padding-left: 8px;
 }
 
 .footer-links a:hover::before {
@@ -176,7 +180,7 @@ html, body {
 }
 
 .contact-icon {
-  color: #e96734;
+  color: rgba(228, 143, 57, 1);
   font-size: 14px;
   margin-top: 2px;
   flex-shrink: 0;
@@ -185,48 +189,57 @@ html, body {
 .contact-item p {
   font-size: 14px;
   line-height: 1.5;
-  color: #34495e;
+  color: rgba(255, 255, 255, 0.9);
   margin: 0;
   font-weight: 500;
 }
 
 /* Footer Bottom */
 .footer-bottom {
-  border-top: 1px solid rgba(44, 62, 80, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
   padding: 25px 0;
   margin-top: 30px;
 }
 
 .footer-bottom-content {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  flex-direction: column;
   flex-wrap: wrap;
-  gap: 15px;
+  gap: 12px;
 }
 
 .footer-bottom p {
   font-size: 14px;
-  color: #34495e;
+  color: rgba(255, 255, 255, 0.9);
   margin: 0;
   font-weight: 500;
 }
 
 .footer-bottom-links {
   display: flex;
-  gap: 25px;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .footer-bottom-links a {
   font-size: 14px;
-  color: #34495e;
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   transition: color 0.3s ease;
   font-weight: 500;
 }
 
 .footer-bottom-links a:hover {
-  color: #e96734;
+  color: rgba(228, 143, 57, 1);
+}
+
+.footer-bottom-links .separator {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
 }
 
 /* ===== Responsive Design ===== */
@@ -384,12 +397,11 @@ html, body {
   }
 
   .social-link {
-    width: 32px;
-    height: 32px;
+    font-size: 13px;
   }
 
   .social-link svg {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 

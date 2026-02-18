@@ -1,0 +1,472 @@
+/* Base styles */
+.about-dled-section {
+  position: relative;
+  width: 100%;
+  font-family: "Manrope", Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(240, 248, 250);
+}
+
+.content-section {
+  position: relative;
+  padding: 40px 2px;
+}
+
+.title {
+  color: #443f3f;
+  font-weight: 700;
+  margin: 0 0 24px 0;
+  padding: 0;
+}
+
+.video-responsive {
+  position: relative;
+  width: 100%;
+  max-width: 560px;    /* You can adjust this max width */
+  margin: 65px auto 0 auto; /* Top margin, centered horizontally */
+  padding-bottom: 56.25%;   /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+}
+
+.video-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.image-section,
+.image-container {
+  width: 100%;
+  height: auto;
+  min-height: unset;
+  padding: 0;
+  margin: 0;
+}
+
+.description {
+  color: #443f3f;
+  font-weight: 400;
+  opacity: 0.7;
+  margin: 0 0 32px 0;
+  padding: 0;
+}
+
+.about-button {
+  background-color: #000000;
+  border-radius: 8px;
+  border: none;
+  padding: 10px 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-button span {
+  color: #f9f08d;
+  font-weight: 600;
+  line-height: 32px;
+  white-space: nowrap;
+}
+
+/* .image-section {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+} */
+
+.image-background {
+  background-color: #c4c4c4;
+  border-radius: 24px;
+  width: 100%;
+  height: 375px;
+  position: relative;
+}
+
+.frame-wrapper {
+  position: absolute;
+  background-color: #f9f08d;
+  border-radius: 56px;
+  width: 112px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.frame-icon {
+  width: 72px;
+  height: 72px;
+}
+
+.frame-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.decoration-rectangle-1,
+.decoration-rectangle-2 {
+  position: absolute;
+  background-color: #fef9f8;
+}
+
+/* Desktop styles */
+@media (min-width: 992px) {
+  .about-dled-section {
+    height: 500px;
+    max-width: 1328px;
+    margin: 0 auto;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 0 0 0 95px;
+  }
+
+  .content-section {
+    width: 514px;
+    padding: 56px 0 0 0;
+  }
+
+  .title {
+    font-size: 48px;
+    margin-right: 20px;
+    line-height: 67.2px;
+    width: 514px;
+  }
+
+  .dled-video {
+    width: 100%;
+    padding-right: 30px !important;
+    margin-left: 30px !important;
+  }
+
+  .description {
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.36px;
+    width: 547px;
+    margin-right: 20px;
+    margin-bottom: 72px;
+  }
+
+  .about-button {
+    font-size: 18px;
+  }
+
+  .image-section {
+    width: 634px;
+    height: 559px;
+  }
+
+  .image-background {
+    width: 463px;
+    height: 375px;
+    position: absolute;
+    left: 150px;
+    top: 49px;
+  }
+
+  .frame-wrapper {
+    left: 176px;
+    top: 132px;
+  }
+
+  .decoration-rectangle-1 {
+    width: 377px;
+    height: 322px;
+    left: 257px;
+    top: 237px;
+  }
+
+  .decoration-rectangle-2 {
+    width: 185px;
+    height: 215px;
+    left: 0;
+    top: 0;
+  }
+}
+
+@media (max-width: 1392px) {
+
+  .dled-video {
+    width: 100%;
+    padding-right: 30px !important;
+    margin-left: 30px !important;
+    margin-right: 20px !important;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .video-responsive {
+    max-width: 100%;
+    margin-left: 20px;
+  }
+}
+
+
+/* Mobile styles */
+@media (max-width: 991px) {
+  .about-dled-section {
+    padding: 40px 24px;
+  }
+
+  .image-container {
+    margin: 0 auto;
+    padding-left: 0 !important;
+  }
+
+  .video-responsive {
+    position: relative;
+    width: 100%;
+    max-width: 100%;        /* Full width on mobile */
+    margin-top: 32px;
+    margin-right: 10px;
+    margin-left: 0;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+  }
+
+  .title {
+    font-size: 32px;
+    line-height: 44.8px;
+  }
+
+  .description {
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0.32px;
+  }
+
+  .about-button {
+    font-size: 16px;
+  }
+
+  .image-section {
+    width: 100%;
+    margin-top: 40px;
+    margin: 0 auto;
+    padding-left: 0 !important;
+    height: auto; 
+    min-height: unset; 
+  }
+
+
+  .image-background {
+    width: 100%;
+    height: 250px;
+  }
+
+  .frame-wrapper {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .decoration-rectangle-1 {
+    display: none;
+  }
+
+  .decoration-rectangle-2 {
+    display: none;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .video-responsive {
+    max-width: 100%;
+    max-height: fit-content;
+    margin-top: 32px;
+    margin-right: 10px;
+    margin-left: 0;
+  }
+}
+
+/* ===== Timeline Styles ===== */
+.about-page .timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+/* Central connecting line */
+.about-page .timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #e96734, #f4a261);
+  border-radius: 2px;
+  z-index: 1;
+}
+
+/* Override index.css timeline styles */
+.about-page .timeline::after {
+  display: none !important;
+}
+
+.about-page .timeline-item {
+  position: relative;
+  margin: 40px 0;
+  width: 50%;
+}
+
+.about-page .timeline-item.left {
+  left: 0;
+  padding-right: 40px;
+}
+
+.about-page .timeline-item.right {
+  left: 50%;
+  padding-left: 40px;
+}
+
+/* Timeline dots - override index.css */
+.about-page .timeline-item::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  width: 16px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 4px solid #e96734;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.about-page .timeline-item::after {
+  display: none !important;
+}
+
+.about-page .timeline-item.left::before {
+  right: -8px;
+}
+
+.about-page .timeline-item.right::before {
+  left: -8px;
+}
+
+/* Timeline content */
+.about-page .timeline-content {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.about-page .timeline-content:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Timeline arrows */
+.about-page .timeline-item.left .timeline-content::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  right: -12px;
+  width: 0;
+  height: 0;
+  border: 12px solid transparent;
+  border-left-color: #fff;
+  border-right: 0;
+}
+
+.about-page .timeline-item.right .timeline-content::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: -12px;
+  width: 0;
+  height: 0;
+  border: 12px solid transparent;
+  border-right-color: #fff;
+  border-left: 0;
+}
+
+.about-page .timeline-content h3 {
+  color: #e96734;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.about-page .timeline-content p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===== Timeline Responsive Design ===== */
+@media (max-width: 768px) {
+  .about-page .timeline::before {
+    left: 20px;
+  }
+
+  .about-page .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    padding-left: 60px !important;
+    padding-right: 0 !important;
+  }
+
+  .about-page .timeline-item::before {
+    left: 12px !important;
+    right: auto !important;
+  }
+
+  .about-page .timeline-item .timeline-content::after {
+    display: none;
+  }
+
+  .about-page .timeline-content {
+    margin-left: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-page .timeline {
+    padding: 20px 0;
+  }
+
+  .about-page .timeline-item {
+    margin: 30px 0;
+    padding-left: 50px !important;
+  }
+
+  .about-page .timeline-content {
+    padding: 20px;
+    margin-left: 10px;
+  }
+
+  .about-page .timeline-content h3 {
+    font-size: 20px;
+  }
+
+  .about-page .timeline-content p {
+    font-size: 14px;
+  }
+}
